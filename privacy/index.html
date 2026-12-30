@@ -1,83 +1,24 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="tr">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Gizlilik Politikası - DriveMate</title>
-<style>body{font-family:-apple-system,sans-serif;max-width:680px;margin:0 auto;padding:40px 20px;background:#fff;color:#1d1d1f;line-height:1.7}h1{font-size:1.8em}h2{font-size:1.2em;margin-top:32px}p,li{color:#333}ul{padding-left:20px}.meta{color:#666;font-size:.9em;margin-bottom:32px}hr{border:none;border-top:1px solid #eee;margin:40px 0}a{color:#0066cc}@media (prefers-color-scheme:dark){body{background:#000;color:#f5f5f7}p,li{color:#bbb}.meta{color:#999}hr{border-top-color:#333}a{color:#4da3ff}}</style>
+<title>Atalab</title>
+<link rel="canonical" href="https://atalab.dev/drivemate/privacy/">
+<script>
+// Eski adres: aynı sayfanın atalab.dev'deki yerine gider. Uygulamanın söylediği dil ve # sonrası (paylaşılan program) korunur.
+(function () {
+  var h = location.hash, l = new URLSearchParams(location.search).get("lang") || (/^#(tr|en)$/.test(h) ? h.slice(1) : "");
+  if (/^#(tr|en)$/.test(h)) h = "";
+  var s = l === "tr" || l === "en", d = s ? l : /^tr\b/i.test(navigator.language || "") ? "tr" : "en";
+  location.replace("https://atalab.dev/" + (d === "tr" ? "tr/" : "") + "drivemate/privacy/" + (s ? "?lang=" + l : "") + h);
+})();
+</script>
+<noscript><meta http-equiv="refresh" content="0; url=https://atalab.dev/tr/drivemate/privacy/"></noscript>
+<style>body{font:17px/1.6 -apple-system,system-ui,sans-serif;max-width:560px;margin:0 auto;padding:48px 22px;background:#F0F4EC;color:#0F3D2E}a{color:inherit}</style>
 </head>
 <body>
-<h1>Gizlilik Politikası</h1>
-<p class="meta">Uygulama: <strong>DriveMate</strong> | Geliştirici: <strong>Atain Studio</strong> | Son güncelleme: 28 Aralık 2026</p>
-<h2>Kısaca</h2>
-<p>DriveMate hesap istemez. Uyarılar telefonunuzda hesaplanır, sürüşleriniz kaydedilip sunucularımıza gönderilmez. Konumunuz yalnızca aşağıda yazan iki durumda telefondan çıkar.</p>
-<h2>Konum</h2>
-<ul>
-<li><strong>Uyarılar:</strong> Kamera mesafesi, hız ve ortalama hız koridoru takibi cihazda hesaplanır. Sürüş sırasında ekran kilitliyken de çalışabilmesi için konum arka planda kullanılır.</li>
-<li><strong>Bildirim gönderirseniz:</strong> Seyyar radar ya da sabit kamera bildirdiğinizde o anki koordinatınız, oraya gelirken gittiğiniz son yaklaşık 1 kilometrelik yol, bildirim türü, zamanı ve yazdıysanız hız limiti sunucumuza (Google Firebase) kaydedilir. Yol, yalnız aynı yönden gelen sürücülerin uyarılması için gerekir. Nokta diğer kullanıcılara gösterilir; bildirim kaydı, yol bilgisi dahil, herkes tarafından okunabilir. Bildirimde adınız ya da hesabınız yer almaz. Evinizin önü gibi bilinmesini istemediğiniz bir yerden bildirim göndermeyin.</li>
-<li><strong>Hedef şehir seçerseniz:</strong> Güzergâhtaki koridorları bulmak için başlangıç noktanız (o anki konumunuz ya da yakın bir ilçe merkezi) ve hedefiniz T.C. İçişleri Bakanlığı'nın rota servisine gönderilir. Hedef seçili kaldıkça bu istek yaklaşık saatte bir yinelenebilir.</li>
-<li><strong>Harita:</strong> Harita Apple Haritalar ile gösterilir; Apple'ın kendi gizlilik politikası geçerlidir.</li>
-</ul>
-<h2>Diğer veriler</h2>
-<ul>
-<li><strong>Anonim kimlik:</strong> Firebase, uygulamaya rastgele bir kimlik verir. Ad, e-posta ya da parola istenmez.</li>
-<li><strong>Kullanım verileri:</strong> Firebase Analytics, uygulamanın açılması ve cihaz modeli gibi genel kullanım bilgilerini toplar.</li>
-<li><strong>Satın alma:</strong> DriveMate Premium aboneliğini Apple tahsil eder. Aboneliğin geçerli olup olmadığını RevenueCat, anonim bir kimlikle doğrular. Kart bilgilerinizi görmeyiz.</li>
-<li><strong>Reklam:</strong> Ücretsiz sürümde Google AdMob reklam gösterir. Reklam kimliğiniz yalnızca izin verirseniz kullanılır. İzin vermezseniz reklamlar yine görünür ama bu kimlik kullanılmaz.</li>
-</ul>
-<h2>Hizmet sağlayıcılar</h2>
-<ul>
-<li><a href="https://policies.google.com/privacy">Google (Firebase, AdMob)</a></li>
-<li><a href="https://www.revenuecat.com/privacy">RevenueCat</a></li>
-<li><a href="https://www.apple.com/legal/privacy/">Apple</a></li>
-<li>T.C. İçişleri Bakanlığı rota servisi (yalnızca hedef şehir seçildiğinde)</li>
-</ul>
-<h2>Saklama ve silme</h2>
-<p>Seyyar radar bildirimleri 24 saat sonra uygulamada gösterilmez; sabit kamera bildirimleri, yeterince ret ya da şikâyet almadıkça kalır. Bir bildirimi şikâyet ettiğinizde yalnızca şikâyet sayısı artar, kimin şikâyet ettiği yazılmaz. Haritadaki bir kamera için “Kamera yok diye bildir” derseniz sunucuya yalnızca o kameranın yeri ve kaç kez “yok” dendiği yazılır, sizin konumunuz yazılmaz. Telefonunuzun anonim kullanıcı kodu Ayarlar’daki Sürüm satırına basılı tutunca kopyalanır; bir kayda yalnızca kamera listesini düzeltme yetkisi verdiğimiz kullanıcıların yaptığı düzeltmelerde yazılır. Gönderdiğiniz bir bildirimin silinmesini isterseniz yaklaşık yerini ve zamanını <a href="mailto:ataaunall@gmail.com">ataaunall@gmail.com</a> adresine yazın. Bildirimler kimliğinize bağlı olmadığından başka türlü bulamayız. Uygulamayı silmek telefondaki verileri kaldırır.</p>
-<h2>İzinleriniz</h2>
-<p>Konum ve izleme iznini istediğiniz zaman iOS Ayarlar &gt; DriveMate bölümünden değiştirebilirsiniz.</p>
-<h2>Haklarınız</h2>
-<p>KVKK'nın 11. maddesi ve GDPR size verileriniz hakkında bilgi alma, düzeltme, silme ve itiraz hakları verir. Kullanmak için ataaunall@gmail.com adresine yazın. Kişisel Verileri Koruma Kurumu'na ya da ülkenizin veri koruma kurumuna şikâyette bulunabilirsiniz. Google ve RevenueCat verileri yurt dışındaki sunucularda işleyebilir.</p>
-<h2>Çocuklar</h2>
-<p>DriveMate sürücüler içindir, çocuklara yönelik değildir.</p>
-<h2>İletişim</h2>
-<p><a href="mailto:ataaunall@gmail.com">ataaunall@gmail.com</a></p><hr>
-<h1 lang="en">Privacy Policy</h1>
-<div lang="en">
-<p class="meta">App: <strong>DriveMate</strong> | Developer: <strong>Atain Studio</strong> | Last updated: 28 December 2026</p>
-<h2>In short</h2>
-<p>DriveMate needs no account. Alerts are computed on your phone and your drives are not recorded on our servers. Your location leaves the phone only in the two cases below.</p>
-<h2>Location</h2>
-<ul>
-<li><strong>Alerts:</strong> camera distance, speed and average-speed corridor tracking are computed on the device. Location is used in the background so this keeps working while the screen is locked.</li>
-<li><strong>If you send a report:</strong> when you report a mobile radar or fixed camera, your current coordinates, roughly the last 1 kilometre of road you drove to reach that point, the report type, time and any speed limit you enter are stored on our server (Google Firebase). The road is needed so that only drivers coming from the same direction are warned. The point is shown to other users; the report record, including the road, can be read by anyone. It carries no name or account. Do not send a report from a place you want to keep private, such as your home.</li>
-<li><strong>If you choose a destination city:</strong> your start point (current position or a nearby district centre) and destination are sent to the Turkish Ministry of Interior route service to find corridors. While the destination stays selected this may repeat about once an hour.</li>
-<li><strong>Map:</strong> the map is provided by Apple Maps under Apple's privacy policy.</li>
-</ul>
-<h2>Other data</h2>
-<ul>
-<li><strong>Anonymous ID:</strong> Firebase assigns a random identifier. No name, email or password is requested.</li>
-<li><strong>Usage data:</strong> Firebase Analytics collects general usage information such as app opens and device model.</li>
-<li><strong>Purchases:</strong> Apple charges the DriveMate Premium subscription. RevenueCat checks whether it is active using an anonymous ID. We never see your card details.</li>
-<li><strong>Ads:</strong> the free version shows Google AdMob ads. Your advertising identifier is used only if you allow it. If you do not, ads still appear without it.</li>
-</ul>
-<h2>Service providers</h2>
-<ul>
-<li><a href="https://policies.google.com/privacy">Google (Firebase, AdMob)</a></li>
-<li><a href="https://www.revenuecat.com/privacy">RevenueCat</a></li>
-<li><a href="https://www.apple.com/legal/privacy/">Apple</a></li>
-<li>Turkish Ministry of Interior route service (only when a destination city is chosen)</li>
-</ul>
-<h2>Retention and deletion</h2>
-<p>Mobile radar reports stop appearing after 24 hours; fixed camera reports remain unless they receive enough denials or complaints. When you flag a report only a complaint count is increased; who flagged it is not stored. If you report that a camera on the map does not exist, only that camera’s location and the number of such reports are stored, not your location. Your phone’s anonymous user code can be copied by long-pressing the Version row in Settings; it is written to a record only for corrections made by users we have authorised to edit the camera list. To have a report deleted, email <a href="mailto:ataaunall@gmail.com">ataaunall@gmail.com</a> with its approximate place and time. Reports are not linked to your identity, so we cannot find them otherwise. Deleting the app removes the data stored on your phone.</p>
-<h2>Your permissions</h2>
-<p>You can change location and tracking permission at any time in iOS Settings &gt; DriveMate.</p>
-<h2>Your rights</h2>
-<p>Article 11 of Türkiye's data protection law (KVKK) and the GDPR give you rights to access, correct, delete, and object to the use of your data. Write to ataaunall@gmail.com to use them. You may also complain to the Turkish Personal Data Protection Authority or your local authority. Google and RevenueCat may process data on servers outside your country.</p>
-<h2>Children</h2>
-<p>DriveMate is for drivers and is not directed at children.</p>
-<h2>Contact</h2>
-<p><a href="mailto:ataaunall@gmail.com">ataaunall@gmail.com</a></p>
-</div>
+<p>Bu sayfa taşındı: <a href="https://atalab.dev/tr/drivemate/privacy/">atalab.dev/tr/drivemate/privacy/</a></p>
+<p lang="en">This page has moved: <a href="https://atalab.dev/drivemate/privacy/">atalab.dev/drivemate/privacy/</a></p>
 </body>
 </html>
